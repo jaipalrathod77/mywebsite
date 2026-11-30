@@ -1,22 +1,1431 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Website</title>
-    <style>
-        body {
-            font-family: Arial;
-            text-align: center;
-            background: #f2f5f9;
-            padding: 80px 20px;
-        }
-        h1 {
-            color: #1769aa;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FAASADOT | Digital Marketing Agency in Bengaluru</title>
+
+<meta name="description" content="FAASADOT Digital Marketing Agency helps businesses grow with SEO, Local SEO, Google Ads, Meta Ads, social media marketing and website development in Bengaluru.">
+
+<meta name="keywords" content="Faasadot, Digital Marketing Agency Bengaluru, SEO Agency Bangalore, Local SEO, Google Ads, Meta Ads, Website Development">
+
+<meta name="author" content="FAASADOT Digital Marketing Agency">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#171310">
+
+<meta property="og:title" content="FAASADOT | Think. Build. Grow.">
+<meta property="og:description" content="Digital marketing solutions that help your business grow.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MarketingAgency",
+  "name": "FAASADOT Digital Marketing Agency",
+  "description": "Digital marketing agency offering SEO, Local SEO, Google Ads, Meta Ads, social media marketing and website development.",
+  "telephone": "+918197473097",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Bengaluru",
+    "addressRegion": "Karnataka",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 12.9421071,
+    "longitude": 77.6279223
+  },
+  "hasMap": "https://www.google.com/maps/place/Faasadot+Digital+Marketing/",
+  "areaServed": {
+    "@type": "City",
+    "name": "Bengaluru"
+  }
+}
+</script>
+
+<style>
+:root {
+    --orange: #e66a32;
+    --orange-dark: #bd4e24;
+    --brown: #573323;
+    --dark: #171310;
+    --dark-soft: #211a16;
+    --cream: #faf7f3;
+    --white: #ffffff;
+    --gray: #77716d;
+    --border: #eae3dc;
+    --heading: 'Manrope', sans-serif;
+    --body: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: var(--body);
+    color: var(--dark);
+    background: white;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.eyebrow {
+    color: var(--orange-dark);
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.section-title {
+    font-family: var(--heading);
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    font-weight: 800;
+}
+
+.section-description {
+    color: var(--gray);
+    max-width: 650px;
+    margin-top: 17px;
+    font-size: 16px;
+}
+
+.center {
+    text-align: center;
+}
+
+.center .section-description {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    width: 185px;
+    flex-shrink: 0;
+}
+
+.brand img {
+    display: block;
+    width: 100%;
+    height: 75px;
+    object-fit: contain;
+    object-position: center;
+    background: white;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 700;
+    color: #403a36;
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    color: var(--orange);
+}
+
+.nav-cta {
+    padding: 12px 23px;
+    border-radius: 5px;
+    background: var(--orange);
+    color: white !important;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 85% 25%, rgba(230,106,50,.22), transparent 30%),
+        linear-gradient(120deg, #171310, #30221a);
+    color: white;
+    padding: 125px 0 130px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    border: 1px solid rgba(230,106,50,.2);
+    border-radius: 50%;
+    right: -100px;
+    bottom: -230px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 830px;
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 9px 17px;
+    border: 1px solid rgba(230,106,50,.5);
+    border-radius: 50px;
+    color: #ff9b6c;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 27px;
+}
+
+.hero h1 {
+    font-family: var(--heading);
+    font-size: clamp(43px, 6.5vw, 76px);
+    line-height: 1.1;
+    letter-spacing: -3px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    max-width: 660px;
+    color: #d0c7c0;
+    font-size: 17px;
+    margin: 27px 0 34px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px 26px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 800;
+    transition: .25s;
+    cursor: pointer;
+}
+
+.btn-orange {
+    color: white;
+    background: var(--orange);
+}
+
+.btn-orange:hover {
+    background: var(--orange-dark);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    color: white;
+    border: 1px solid #77645a;
+}
+
+.btn-outline:hover {
+    border-color: var(--orange);
+    color: #ff9b6c;
+}
+
+.hero-tagline {
+    margin-top: 50px;
+    font-family: var(--heading);
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #c4aaa0;
+    font-weight: 800;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.about-image {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    border-radius: 7px;
+}
+
+.about-text p {
+    color: var(--gray);
+    margin-top: 18px;
+}
+
+.about-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.about-point {
+    padding: 14px;
+    background: var(--cream);
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.about-point span {
+    color: var(--orange);
+    margin-right: 7px;
+}
+
+/* SERVICES */
+
+.services {
+    background: var(--cream);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 50px;
+}
+
+.service-card {
+    padding: 32px 28px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--orange);
+    box-shadow: 0 15px 35px rgba(70,40,20,.07);
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: #fff0e8;
+    color: var(--orange-dark);
+    font-size: 25px;
+    border-radius: 9px;
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    font-family: var(--heading);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* WHY US */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.why-panel {
+    background: var(--dark);
+    color: white;
+    border-radius: 12px;
+    padding: 50px 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.why-panel h3 {
+    font-family: var(--heading);
+    font-size: 37px;
+    line-height: 1.25;
+}
+
+.why-panel h3 span {
+    color: var(--orange);
+}
+
+.why-panel p {
+    color: #c6bcb5;
+    margin-top: 20px;
+}
+
+.why-list {
+    margin-top: 30px;
+}
+
+.why-item {
+    display: flex;
+    gap: 14px;
+    margin-top: 22px;
+}
+
+.check {
+    color: var(--orange);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.why-item h4 {
+    font-size: 16px;
+}
+
+.why-item p {
+    margin: 3px 0 0;
+    font-size: 14px;
+    color: var(--gray);
+}
+
+/* PROCESS */
+
+.process {
+    background: var(--cream);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 45px;
+}
+
+.process-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 28px 22px;
+    border-radius: 8px;
+}
+
+.process-number {
+    color: var(--orange);
+    font-family: var(--heading);
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.process-card h3 {
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.process-card p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* CTA */
+
+.cta {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.cta h2 {
+    font-family: var(--heading);
+    font-size: clamp(30px, 4vw, 45px);
+}
+
+.cta p {
+    color: #c9beb6;
+    margin: 18px auto 28px;
+}
+
+/* LOCATION */
+
+.location-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.location-detail {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.location-icon {
+    color: var(--orange);
+    font-size: 22px;
+}
+
+.location-detail strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.location-detail p,
+.location-detail a {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.map-frame {
+    display: block;
+    width: 100%;
+    height: 420px;
+    border: 0;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--cream);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 50px;
+    margin-top: 45px;
+}
+
+.contact-details {
+    padding-top: 15px;
+}
+
+.contact-form {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 35px;
+}
+
+.contact-form h3 {
+    font-family: var(--heading);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 14px;
+    margin: 8px 0;
+    outline: none;
+    background: white;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: var(--orange);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form button {
+    border: none;
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #171310;
+    color: white;
+    padding: 65px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 45px;
+    margin-bottom: 45px;
+}
+
+.footer-logo {
+    display: block;
+    width: 185px;
+    height: 95px;
+    object-fit: contain;
+    background: white;
+    border-radius: 5px;
+}
+
+.footer p {
+    color: #b7aaa2;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+.footer h4 {
+    margin-bottom: 17px;
+}
+
+.footer-links a {
+    display: block;
+    color: #b7aaa2;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: var(--orange);
+}
+
+.copyright {
+    border-top: 1px solid #40332d;
+    padding-top: 20px;
+    text-align: center;
+    color: #998c84;
+    font-size: 12px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    right: 23px;
+    bottom: 23px;
+    z-index: 999;
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #25d366;
+    color: white;
+    font-size: 27px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+    .nav-links {
+        gap: 16px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid,
+    .why-grid,
+    .location-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 700px) {
+    .navbar {
+        min-height: 72px;
+    }
+
+    .brand {
+        width: 145px;
+    }
+
+    .brand img {
+        height: 65px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: white;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        padding: 90px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .services-grid,
+    .process-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-points {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+
+    .why-panel {
+        padding: 35px 25px;
+    }
+
+    .map-frame {
+        height: 320px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        transition-duration: .01ms !important;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>Welcome to My Website!</h1>
-    <p>My website is hosted for free using GitHub Pages.</p>
+
+<!-- HEADER -->
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="#home" class="brand" aria-label="FAASADOT Home">
+            <img src="faasadot-logo.png" alt="FAASADOT - Think Build Grow">
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#location">Location</a>
+            <a href="#contact" class="nav-cta">Let's Talk</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                DIGITAL MARKETING AGENCY · BENGALURU
+            </div>
+
+            <h1>
+                Think. Build. <span>Grow.</span><br>
+                Your Business Deserves More.
+            </h1>
+
+            <p class="hero-description">
+                We help businesses build a powerful online presence,
+                reach the right audience and generate meaningful
+                opportunities through strategic digital marketing.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-orange">
+                    Get Started →
+                </a>
+
+                <a href="#services" class="btn btn-outline">
+                    Explore Services
+                </a>
+            </div>
+
+            <div class="hero-tagline">
+                THINK · BUILD · GROW
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section-padding" id="about">
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img src="faasadot-logo.png"
+                 alt="FAASADOT original brand identity">
+        </div>
+
+        <div class="about-text">
+
+            <div class="eyebrow">ABOUT FAASADOT</div>
+
+            <h2 class="section-title">
+                We Build Digital Experiences That Matter.
+            </h2>
+
+            <p>
+                FAASADOT is a digital marketing agency based in
+                Bengaluru, Karnataka. We help businesses strengthen
+                their digital presence through creative thinking,
+                effective marketing strategies and technology.
+            </p>
+
+            <p>
+                From improving Google visibility to generating
+                enquiries through paid advertising, our focus is
+                on helping brands connect with their customers.
+            </p>
+
+            <div class="about-points">
+                <div class="about-point"><span>✓</span> Digital Strategy</div>
+                <div class="about-point"><span>✓</span> Creative Solutions</div>
+                <div class="about-point"><span>✓</span> Online Visibility</div>
+                <div class="about-point"><span>✓</span> Business Growth</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section-padding services" id="services">
+    <div class="container">
+
+        <div class="center">
+            <div class="eyebrow">WHAT WE DO</div>
+            <h2 class="section-title">Our Digital Marketing Services</h2>
+            <p class="section-description">
+                Complete digital solutions designed to help
+                your brand stand out and reach more customers.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <div class="service-icon">⌕</div>
+                <h3>Search Engine Optimization</h3>
+                <p>
+                    Improve your Google search visibility,
+                    website rankings and organic traffic
+                    with strategic SEO.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">📍</div>
+                <h3>Google Maps & Local SEO</h3>
+                <p>
+                    Improve local search visibility and help
+                    nearby customers discover your business
+                    through Google Maps.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3>Google Ads</h3>
+                <p>
+                    Reach high-intent customers with
+                    targeted Google advertising campaigns
+                    designed around your business goals.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Meta Ads</h3>
+                <p>
+                    Generate enquiries and build brand
+                    awareness through Facebook and
+                    Instagram advertising.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Website Development</h3>
+                <p>
+                    Professional, responsive and
+                    user-friendly websites that create
+                    a strong online identity.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">✦</div>
+                <h3>Social Media Marketing</h3>
+                <p>
+                    Build your brand through engaging
+                    content, creative campaigns and
+                    social media strategies.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY US -->
+
+<section class="section-padding">
+    <div class="container why-grid">
+
+        <div>
+            <div class="eyebrow">WHY CHOOSE FAASADOT</div>
+
+            <h2 class="section-title">
+                More Than Marketing. A Partner in Your Growth.
+            </h2>
+
+            <p class="section-description">
+                Every business has a different story.
+                We focus on understanding your objectives
+                and developing a digital strategy that
+                supports your business.
+            </p>
+
+            <div class="why-list">
+
+                <div class="why-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Business-Focused Strategy</h4>
+                        <p>Solutions aligned with your marketing objectives.</p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Creative Thinking</h4>
+                        <p>Creative approaches to building your brand.</p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Complete Digital Solutions</h4>
+                        <p>SEO, paid advertising and website services.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="why-panel">
+            <div class="eyebrow" style="color:#ff9868">
+                OUR BRAND PROMISE
+            </div>
+
+            <h3>
+                Think Smart.<br>
+                Build Strong.<br>
+                <span>Grow Together.</span>
+            </h3>
+
+            <p>
+                We believe meaningful digital growth starts
+                with the right ideas, thoughtful execution
+                and continuous improvement.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="section-padding process">
+    <div class="container">
+
+        <div class="center">
+            <div class="eyebrow">OUR PROCESS</div>
+            <h2 class="section-title">A Clear Path to Digital Growth</h2>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card">
+                <div class="process-number">01</div>
+                <h3>Discover</h3>
+                <p>Understand your business, audience and objectives.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">02</div>
+                <h3>Plan</h3>
+                <p>Create a strategy based on your business needs.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">03</div>
+                <h3>Execute</h3>
+                <p>Implement your digital marketing campaigns.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">04</div>
+                <h3>Improve</h3>
+                <p>Review performance and optimize your campaigns.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+    <div class="container">
+
+        <div class="eyebrow" style="color:#ff9868">
+            LET'S BUILD SOMETHING GREAT
+        </div>
+
+        <h2>Ready to Grow Your Business?</h2>
+
+        <p>
+            Let's create a digital strategy that moves
+            your business forward.
+        </p>
+
+        <a class="btn btn-orange"
+           href="https://wa.me/918197473097?text=Hello%20FAASADOT%2C%20I%20am%20interested%20in%20your%20digital%20marketing%20services."
+           target="_blank"
+           rel="noopener noreferrer">
+            Start a Conversation →
+        </a>
+
+    </div>
+</section>
+
+<!-- LOCATION -->
+
+<section class="section-padding" id="location">
+    <div class="container location-grid">
+
+        <div>
+            <div class="eyebrow">OUR LOCATION</div>
+
+            <h2 class="section-title">
+                Find FAASADOT on Google Maps
+            </h2>
+
+            <p class="section-description">
+                Connect with FAASADOT Digital Marketing
+                Agency in Bengaluru, Karnataka, India.
+            </p>
+
+            <div class="location-detail">
+                <div class="location-icon">📍</div>
+                <div>
+                    <strong>Location</strong>
+                    <p>Bengaluru, Karnataka, India</p>
+                </div>
+            </div>
+
+            <div class="location-detail">
+                <div class="location-icon">☎</div>
+                <div>
+                    <strong>Call / WhatsApp</strong>
+                    <a href="tel:+918197473097">+91 81974 73097</a>
+                </div>
+            </div>
+
+            <div class="location-detail">
+                <div class="location-icon">🌐</div>
+                <div>
+                    <strong>Google Business Listing</strong>
+                    <a href="https://www.google.com/maps/place/Faasadot+Digital+Marketing/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View on Google Maps →
+                    </a>
+                </div>
+            </div>
+
+            <a class="btn btn-orange"
+               href="https://www.google.com/maps/dir/?api=1&destination=12.9421071,77.6279223"
+               target="_blank"
+               rel="noopener noreferrer">
+                Get Directions →
+            </a>
+        </div>
+
+        <iframe
+            class="map-frame"
+            src="https://maps.google.com/maps?q=12.9421071,77.6279223&z=16&output=embed"
+            title="FAASADOT Digital Marketing Google Maps"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section-padding contact" id="contact">
+    <div class="container">
+
+        <div class="center">
+            <div class="eyebrow">CONTACT US</div>
+            <h2 class="section-title">Let's Talk About Your Business</h2>
+            <p class="section-description">
+                Tell us what you need. Our enquiry form
+                will open a WhatsApp conversation.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-details">
+                <h3 style="font-family:var(--heading);font-size:27px">
+                    Let's Connect
+                </h3>
+
+                <p class="section-description">
+                    Whether you need SEO, online advertising,
+                    a new website or social media marketing,
+                    let's discuss your requirements.
+                </p>
+
+                <div class="location-detail">
+                    <div class="location-icon">☎</div>
+                    <div>
+                        <strong>Phone</strong>
+                        <a href="tel:+918197473097">+91 81974 73097</a>
+                    </div>
+                </div>
+
+                <div class="location-detail">
+                    <div class="location-icon">💬</div>
+                    <div>
+                        <strong>WhatsApp</strong>
+                        <a href="https://wa.me/918197473097"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Chat with FAASADOT
+                        </a>
+                    </div>
+                </div>
+
+                <div class="location-detail">
+                    <div class="location-icon">📍</div>
+                    <div>
+                        <strong>Location</strong>
+                        <p>Bengaluru, Karnataka, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <h3>Send an Enquiry</h3>
+
+                <div class="form-row">
+                    <input type="text"
+                           id="name"
+                           placeholder="Your Name"
+                           autocomplete="name"
+                           required>
+
+                    <input type="tel"
+                           id="phone"
+                           placeholder="Phone Number"
+                           autocomplete="tel"
+                           pattern="[0-9+\s()-]{7,20}"
+                           required>
+                </div>
+
+                <select id="service" required>
+                    <option value="">Select Your Service</option>
+                    <option>SEO Services</option>
+                    <option>Google Maps / Local SEO</option>
+                    <option>Google Ads</option>
+                    <option>Meta Ads</option>
+                    <option>Website Development</option>
+                    <option>Social Media Marketing</option>
+                    <option>Other</option>
+                </select>
+
+                <textarea id="message"
+                          placeholder="Tell us about your requirements"
+                          required></textarea>
+
+                <button type="submit" class="btn btn-orange">
+                    Send Enquiry via WhatsApp →
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <img src="faasadot-logo.png"
+                     alt="FAASADOT Digital Marketing Agency"
+                     class="footer-logo">
+
+                <p>
+                    THINK · BUILD · GROW<br>
+                    Digital marketing solutions for businesses
+                    looking to strengthen their online presence.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#location">Location</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Our Services</h4>
+                <a href="#services">SEO</a>
+                <a href="#services">Local SEO</a>
+                <a href="#services">Google Ads</a>
+                <a href="#services">Meta Ads</a>
+                <a href="#services">Website Development</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> FAASADOT Digital Marketing Agency.
+            All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a class="whatsapp"
+   href="https://wa.me/918197473097?text=Hello%20FAASADOT"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with FAASADOT on WhatsApp">
+    ☎
+</a>
+
+<script>
+"use strict";
+
+// Mobile navigation
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+    });
+});
+
+// Dynamic copyright year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// WhatsApp enquiry form
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    if (!this.reportValidity()) return;
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value.trim();
+
+    const whatsappMessage = [
+        "Hello FAASADOT Digital Marketing Agency!",
+        "",
+        "Name: " + name,
+        "Phone: " + phone,
+        "Service: " + service,
+        "Requirements: " + message
+    ].join("\n");
+
+    const whatsappURL =
+        "https://wa.me/918197473097?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
+});
+</script>
+
 </body>
 </html>
